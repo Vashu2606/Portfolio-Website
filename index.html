@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vashu Sharma Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header / Navbar -->
+    <header>
+        <nav>
+            <div class="left">Vashu Sharma</div>
+            <div class="right">
+                <ul>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact Me</a>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section class="firstSection" id="home">
+            <div class="leftSection">
+                Hi, My name is <span class="purple">Vashu</span>
+                <div>and I am a passionate</div>
+                <div>Web Developer</div>
+                <span id="element"></span>
+                <div class="resume_container">
+                    <button>Download Resume</button>
+                    <button>Visit LinkedIn</button>
+                </div>
+            </div>
+            <div class="rightSection">
+                <img src="MY _PHOTO.jpg" alt="Profile">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="secondSection" id="about">
+            <h1>About Me</h1>
+            <p>I am a B.Tech IT (Information Technology) student with hands-on experience in frontend web development
+                and Python. Built responsive projects and enjoy converting ideas to polished user experiences.I enjoy
+                combining creativity with functionality to develop solutions that are both visually appealing and
+                technically sound. With a continuous learning mindset, I am eager to take on new challenges, grow my
+                expertise, and contribute to impactful projects that make a difference.</p>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skillsBox" id="skills">
+            <h2>Skills</h2>
+            <div class="skill-buttons">
+                <button class="btn">HTML</button>
+                <button class="btn">CSS</button>
+                <button class="btn">JAVASCRIPT</button>
+                <button class="btn">PYTHON</button>
+                <button class="btn">SQL</button>
+                <button class="btn">EXCEL</button>
+
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects" id="projects">
+            <h2>Projects</h2>
+            <div class="container">
+                <div class="project-card">
+                    <img src="Foodie img.png" alt="Foodie website" class="image">
+                    <h3>Foodie Website</h3>
+                    <p>This project, titled Foodie, is a modern online food ordering website designed to provide users
+                        with a simple and engaging way to explore menus and place food orders. The homepage features a
+                        clean layout with a navigation bar containing links to Home, Menu, Services, About Us, and
+                        Contacts, along with a Sign In button for user login.</p>
+                    <div class="project-buttons">
+                        <button class="projectButton">Live Demo</button>
+                        <button class="projectButton">Code</button>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="fitnessTracker img.png" alt="Gym Website" class="image">
+                    <h3>Gym Website</h3>
+                    <p>The Fitness Tracker Website is a responsive web application designed to help users monitor and
+                        improve their health and fitness goals. It allows users to track daily activities such as
+                        workouts, steps, calories burned, and progress over time through an intuitive interface. The
+                        website includes sections for personalized workout plans, nutrition guidance, and progress
+                        visualization using charts and statistics.</p>
+                    <div class="project-buttons">
+                        <button class="projectButton">Live Demo</button>
+                        <button class="projectButton">Code</button>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="excel img.png" alt="excel" class="image">
+                    <h3>Excel Sales Dashboard</h3>
+                    <p>The Excel Sales Dashboard project is designed to provide a comprehensive and interactive view of
+                        sales performance data. It transforms raw sales figures into visually appealing charts and
+                        graphs.It highlights strong skills in data analysis, visualization, and reporting using Excel,
+                        and demonstrates the ability to convert complex datasets into actionable business insights for
+                        decision-making.</p>
+                    <div class="project-buttons">
+                        <button class="projectButton">Live Demo</button>
+                        <button class="projectButton">Code</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->                                 
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out using the form or through my contact info.</p>
+            <div class="contact-container">
+                <form>
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+                <div class="contact-info">
+                    <h3>Get in Touch</h3>
+                    <p>Email: <a href="mailto:vashu@example.com">vashu@example.com</a></p>
+                    <p>Phone: +91 8755xxxxxx</p>
+                    <p>LinkedIn: <a href="#" target="_blank">LinkedIn: https://www.linkedin.com/in/
+                            vashu-sharma-21836826a</a></p>
+                    <p>Github: <a href="#" target="_blank">Github: https://github.com/Vashu2606</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Frontend Developer', 'Video Editor'],
+            typeSpeed: 50,
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>
